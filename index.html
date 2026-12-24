@@ -32,7 +32,7 @@ h1,h2{font-family:Cinzel,serif;line-height:1.12}h1{font-size:clamp(2.4rem,6vw,4.
 .art .fusion{position:absolute;inset:auto 18px 18px 18px;background:rgba(0,0,0,.55);border:1px solid var(--line);border-radius:18px;padding:14px 16px;font-weight:700}
 section{padding:44px 0;border-top:1px solid rgba(201,164,76,.18)}p{color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(160deg,var(--panel),#0a100c);border:1px solid var(--line);border-radius:22px;padding:24px}
-.card .ico{font-size:2.6rem}.card h3{margin:.4em 0;font-family:Cinzel,serif;color:var(--gold2)}
+.card .ico{font-size:2.6rem}.card img.top{width:100%;height:320px;object-fit:cover;border-radius:16px;border:1px solid var(--line);display:block}.views{display:inline-block;margin-top:10px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold2);font-weight:800;font-size:.85rem}.post .thumb img{width:100%;height:100%;object-fit:cover;display:block}.card h3{margin:.4em 0;font-family:Cinzel,serif;color:var(--gold2)}
 .poll{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.poll button{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:18px;padding:18px;font:inherit;font-weight:800;cursor:pointer}.poll button:hover{border-color:var(--gold)}
 .bar{height:8px;background:#222;border-radius:99px;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));width:33%}
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.filters button{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}.filters button.active{background:var(--gold);color:#171106}
@@ -66,9 +66,9 @@ footer{border-top:1px solid var(--line);padding:34px 20px;text-align:center;colo
 
 <section id="arti"><div class="kicker">Le tre arti</div><h2>Tre arti, un'unica mano</h2>
 <div class="grid">
-<article class="card"><div class="ico">🍕</div><h3>Pizza &amp; Lievitati</h3><p>Impasti indiretti, alte idratazioni, alveoli grandi e forno a legna: la magia della farina, dal prefermento alla pala romana.</p></article>
-<article class="card"><div class="ico">🧁</div><h3>Bakery</h3><p>Cinnamon roll, cupcake e dolci fatti in casa: il ponte dolce tra i due mondi, soffice dentro e irresistibile fuori.</p></article>
-<article class="card"><div class="ico">🍣</div><h3>Sushi Art</h3><p>Precisione, riso e crudo: l'altra faccia dell'alchimia, dove ogni taglio e ogni chicco contano.</p></article>
+<article class="card"><a href="https://www.instagram.com/reel/DgnjlwdI763/"><img class="top" src="images/pizza-top.jpg" alt="Impasto pizza più visto del profilo"></a><h3>Pizza &amp; Lievitati</h3><span class="views">Più visto · 261 Views</span><p>Impasti indiretti, alte idratazioni, alveoli grandi e forno a legna: la magia della farina, dal prefermento alla pala romana.</p></article>
+<article class="card"><a href="https://www.instagram.com/reel/DhJbrgNKfee/"><img class="top" src="images/bakery-roll-foto.jpg" alt="Cinnamon roll più visto del profilo"></a><h3>Bakery</h3><span class="views">Più visto · 1.571 Views</span><p>Cinnamon roll, cupcake e dolci fatti in casa: il ponte dolce tra i due mondi, soffice dentro e irresistibile fuori.</p></article>
+<article class="card"><a href="https://www.instagram.com/reel/Dfx25lGKAcM/"><img class="top" src="images/sushi-top.jpg" alt="Temaki, sushi più visto del profilo"></a><h3>Sushi Art</h3><span class="views">Più visto · 251 Views</span><p>Precisione, riso e crudo: l'altra faccia dell'alchimia, dove ogni taglio e ogni chicco contano.</p></article>
 </div></section>
 
 <section id="fusione"><div class="kicker">La fusione</div><h2>Team pizza, team sushi o team bakery?</h2>
@@ -89,20 +89,20 @@ footer{border-top:1px solid var(--line);padding:34px 20px;text-align:center;colo
 <footer>Alchimia del Grifo — Pizza · Bakery · Sushi<br><a href="https://www.instagram.com/alchimiadelgrifo/">Instagram @alchimiadelgrifo</a> · © 2026 Salvatore</footer>
 <script>
 const POSTS=[
-{cat:'bakery',icon:'🌀',title:'Cinnamon roll, prima prova',meta:'Reel · 1.571 Views',url:'https://www.instagram.com/reel/DhJbrgNKfee/'},
-{cat:'bakery',icon:'🧁',title:'Cupcake rosa di Chica',meta:'Reel · 180 Views',url:'https://www.instagram.com/reel/Dg5n2lbPZHj/'},
-{cat:'pizza',icon:'🔥',title:'Pizza nel forno a legna',meta:'Reel · 261 Views',url:'https://www.instagram.com/reel/DgnjlwdI763/'},
-{cat:'bakery',icon:'🌀',title:'Cinnamon roll, foto reali',meta:'Reel · 265 Views',url:'https://www.instagram.com/reel/DhJd4phKY8Q/'},
-{cat:'pizza',icon:'🍕',title:'Impasto indiretto con @mrbolla87',meta:'Collaborazione · Ventimiglia',url:'https://www.instagram.com/p/DgFt757xBYo/'},
-{cat:'pizza',icon:'🍞',title:'Pane semola integrale e noci',meta:'Collaborazione con @mrbolla87',url:'https://www.instagram.com/p/DeUFszgjS5C/'},
-{cat:'bakery',icon:'🍫',title:'Fette biscottate bicolor',meta:'Collaborazione con @mrbolla87',url:'https://www.instagram.com/p/DfcRufnxbuf/'},
-{cat:'sushi',icon:'🍣',title:'Sushi Art, sperimentazione costante',meta:'Segui il profilo per i prossimi contenuti',url:'https://www.instagram.com/alchimiadelgrifo/'}
+{cat:'bakery',img:'images/bakery-roll-foto.jpg',title:'Cinnamon roll, prima prova',meta:'Reel · 1.571 Views',url:'https://www.instagram.com/reel/DhJbrgNKfee/'},
+{cat:'bakery',img:'images/bakery-panettone.jpg',title:'Mini panettone al cioccolato',meta:'Reel · 328 Views',url:'https://www.instagram.com/reel/DgX99f9xa0U/'},
+{cat:'bakery',img:'images/bakery-roll-foto.jpg',title:'Cinnamon roll, foto reali',meta:'Reel · 265 Views',url:'https://www.instagram.com/reel/DhJd4phKY8Q/'},
+{cat:'pizza',img:'images/pizza-top.jpg',title:'Pizza nel forno a legna',meta:'Reel · 261 Views',url:'https://www.instagram.com/reel/DgnjlwdI763/'},
+{cat:'sushi',img:'images/sushi-top.jpg',title:'Temaki, un cono di gusto',meta:'Reel · 251 Views',url:'https://www.instagram.com/reel/Dfx25lGKAcM/'},
+{cat:'bakery',img:'images/bakery-cupcake.jpg',title:'Cupcake rosa di Chica',meta:'Reel · 180 Views',url:'https://www.instagram.com/reel/Dg5n2lbPZHj/'},
+{cat:'pizza',img:'images/pizza-pinsa.jpg',title:'Pizza in teglia e pinsa romana',meta:'Reel · 171 Views',url:'https://www.instagram.com/reel/DgH_4KSKsVT/'},
+{cat:'pizza',icon:'🍕',title:'Impasto indiretto con @mrbolla87',meta:'Collaborazione · Ventimiglia',url:'https://www.instagram.com/p/DgFt757xBYo/'}
 ];
 const CATS=[['all','Tutti'],['pizza','Pizza'],['bakery','Bakery'],['sushi','Sushi']];
 let active='all';
 function renderPosts(){
  document.getElementById('filters').innerHTML=CATS.map(([k,l])=>`<button class="${active===k?'active':''}" onclick="active='${k}';renderPosts()">${l}</button>`).join('');
- document.getElementById('posts').innerHTML=POSTS.filter(p=>active==='all'||p.cat===active).map(p=>`<a class="post" href="${p.url}"><div class="thumb">${p.icon}</div><div class="body"><div class="tag">${p.cat}</div><h3>${p.title}</h3><p>${p.meta}</p></div></a>`).join('');
+ document.getElementById('posts').innerHTML=POSTS.filter(p=>active==='all'||p.cat===active).map(p=>`<a class="post" href="${p.url}"><div class="thumb">${p.img?`<img src="${p.img}" alt="${p.title}" loading="lazy">`:p.icon}</div><div class="body"><div class="tag">${p.cat}</div><h3>${p.title}</h3><p>${p.meta}</p></div></a>`).join('');
 }
 const TEAMS=[['pizza','🍕 Team Pizza'],['bakery','🧁 Team Bakery'],['sushi','🍣 Team Sushi']];
 function votes(){try{return JSON.parse(localStorage.getItem('alchimia-votes'))||{pizza:1,bakery:1,sushi:1}}catch(e){return{pizza:1,bakery:1,sushi:1}}}
